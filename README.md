@@ -16,6 +16,9 @@
 
 ⚠️ このアプリは、Artifactのデータ保存機能を利用しています。[Claudeの公式資料](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) でこの機能はFreeプランでは使えないとされていますが、2026/12/14現在では使えているようです。今後使えなくなる可能性もありますので、Freeプランで使用する場合は注意して下さい。
 
+##  インストール方法
+
+Claudeで、「https://github.com/atsuoishimoto/ankifact のアーティファクトを作成してください」 と頼んでください。
 
 ## リポジトリ構成
 
