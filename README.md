@@ -12,7 +12,10 @@
 
 ## 動作環境
 
-本アプリは Claude Artifacts 上で動作するため、利用には Claude (claude.ai) のアカウントが必要です。スマートフォン・PCのブラウザおよびClaudeアプリで利用できます。Freeプランで個人用保存が動作しない場合は、Pro以上のプランが対象です。
+本アプリは Claude Artifacts 上で動作するため、利用には Claude (claude.ai) のアカウントが必要です。スマートフォン・PCのブラウザおよびClaudeアプリで利用できます。
+
+⚠️ このアプリは、Artifactのデータ保存機能を利用しています。[Claudeの公式資料](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) でこの機能はFreeプランでは使えないとされていますが、2026/12/14現在では使えているようです。今後使えなくなる可能性もありますので、Freeプランで使用する場合は注意して下さい。
+
 
 ## リポジトリ構成
 
