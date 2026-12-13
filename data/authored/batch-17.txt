@@ -15,7 +15,7 @@ specific|/spəˈsɪfɪk/|形:具体的な,特定の|a specific example|具体的
 tea|/ti/|名:紅茶,お茶|Would you like some tea?|お茶はいかがですか。||
 hate|/heɪt/|動:ひどく嫌う|I hate cold weather.|寒い天気は大嫌いです。||
 center|/ˈsɛntɚ/|名:中心,センター|the center of the city|市の中心部||
-degree|/dɪˈɡri/|名:度,程度,学位|It's five degrees outside.|外は5度です。||
+degree|/dɪˈɡri/|名:度(温度・角度),程度,学位|It's five degrees outside.|外は5度です。||
 choose|/tʃuz/|動:選ぶ|Choose one from these three.|この3つから1つ選んでください。|past=chose,pp=chosen|
 research|/ˈrisɝtʃ/|名:研究,調査|research on sleep|睡眠に関する研究||
 body|/ˈbɑdi/|名:体,身体|Exercise is good for the body.|運動は体に良いです。|pl=bodies|
