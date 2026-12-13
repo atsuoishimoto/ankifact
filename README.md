@@ -16,6 +16,9 @@
 
 ⚠️ このアプリは、Artifactのデータ保存機能を利用しています。[Claudeの公式資料](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) でこの機能はFreeプランでは使えないとされていますが、2026/12/14現在では使えているようです。今後使えなくなる可能性もありますので、Freeプランで使用する場合は注意して下さい。
 
+##  インストール方法
+
+Claudeで、「https://github.com/atsuoishimoto/ankifact のアーティファクトを作成してください」 と頼んでください。
 
 ## リポジトリ構成
 
@@ -42,6 +45,6 @@ Claude Code の Artifact ツール (publish_files) で `app/` 以下のファイ
 
 ## ライセンス
 
-アプリ本体のプログラムは GNU General Public License v3 以降 (GPL-3.0-or-later) で公開しています。ライセンス全文は `app/LICENSE.txt` に同梱し、アプリ内のアプリ情報からも参照できます。
+アプリ本体のプログラムは GNU General Public License v3 以降で公開しています。ライセンス全文は `app/LICENSE.txt` 参照してください。
 
 単語リストには [NGSL-Spoken](https://www.newgeneralservicelist.com/ngsl-spoken) (New General Service List Project: Browne, C., Culligan, B. & Phillips, J.、CC BY-SA 4.0) を使用しています。日本語訳・例文・問題データは本リポジトリで独自に作成したものです。
