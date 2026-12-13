@@ -1,0 +1,40 @@
+pound|/paʊnd/|名:ポンド(通貨・重さ)|It costs ten pounds.|それは10ポンドします。||
+issue|/ˈɪʃu/|名:問題,論点|This is an important issue.|これは重要な問題です。||
+own|/oʊn/|形:自分自身の;動:所有する|I have my own room.|私には自分の部屋があります。||
+area|/ˈɛriə/|名:地域,区域|This area is very quiet.|この地域はとても静かです。||
+half|/hæf/|名:半分|Half of the cake is gone.|ケーキの半分がなくなりました。|pl=halves|
+bad|/bæd/|形:悪い|The weather is bad today.|今日は天気が悪いです。|comp=worse,sup=worst|
+round|/raʊnd/|形:丸い;前:〜の周りに|The earth is round.|地球は丸いです。||
+eight|/eɪt/|数:8,八つ|The store opens at eight.|店は8時に開きます。||
+help|/hɛlp/|動:助ける,手伝う|Can you help me?|手伝ってもらえますか。||
+ten|/tɛn/|数:10|Count from one to ten.|1から10まで数えなさい。||
+whole|/hoʊl/|形:全体の,丸ごとの|I read the whole book.|私はその本を全部読みました。||
+everything|/ˈɛvriθɪŋ/|代:すべてのもの,何もかも|Everything is ready.|すべて準備ができています。||
+minute|/ˈmɪnɪt/|名:分,ちょっとの間|Wait a minute.|ちょっと待ってください。||
+may|/meɪ/|助:〜してもよい,〜かもしれない|May I come in?|入ってもいいですか。|past=might|___ I use your phone?|助動詞
+whether|/ˈwɛðɚ/|接:〜かどうか|I don't know whether he will come.|彼が来るかどうかわかりません。||Ask him ___ he can swim.|接続詞
+student|/ˈstudənt/|名:学生,生徒|She is a college student.|彼女は大学生です。||
+guess|/ɡɛs/|動:推測する,言い当てる|Guess my age.|私の年齢を当ててみてください。||
+whatever|/wʌtˈɛvɚ/|代:〜するものは何でも|Order whatever you like.|好きなものを何でも注文してください。||
+car|/kɑr/|名:車,自動車|My father washes his car.|父は車を洗います。||
+sit|/sɪt/|動:座る|Please sit on this chair.|この椅子に座ってください。|past=sat,pp=sat|
+bring|/brɪŋ/|動:持ってくる,連れてくる|Bring your lunch tomorrow.|明日お弁当を持ってきてください。|past=brought,pp=brought|
+book|/bʊk/|名:本;動:予約する|This book is interesting.|この本はおもしろいです。||
+name|/neɪm/|名:名前|My name is Ken.|私の名前はケンです。||
+run|/rʌn/|動:走る|I run in the park.|私は公園で走ります。|past=ran,pp=run|
+show|/ʃoʊ/|動:見せる,示す|Show me your ticket.|チケットを見せてください。|past=showed,pp=shown|
+word|/wɝd/|名:単語,言葉|What does this word mean?|この単語はどういう意味ですか。||
+suppose|/səˈpoʊz/|動:思う,仮定する|I suppose you are right.|あなたが正しいと思います。||
+morning|/ˈmɔrnɪŋ/|名:朝,午前|Good morning.|おはようございます。||
+must|/mʌst/|助:〜しなければならない,〜に違いない|You must wear a helmet.|ヘルメットをかぶらなければなりません。||You ___ finish it today.|助動詞
+understand|/ˌʌndɚˈstænd/|動:理解する,わかる|Do you understand this question?|この問題がわかりますか。|past=understood,pp=understood|
+month|/mʌnθ/|名:月,1か月|I will travel next month.|来月旅行します。||
+both|/boʊθ/|限:両方の;代:両方|Both answers are correct.|両方の答えが正しいです。||___ my parents work.|限定詞
+idea|/aɪˈdiə/|名:考え,アイデア|That's a good idea.|それは良い考えです。||
+seven|/ˈsɛvən/|数:7,七つ|A week has seven days.|1週間は7日あります。||
+pretty|/ˈprɪti/|副:かなり;形:かわいい|The test was pretty hard.|テストはかなり難しかったです。||
+somebody|/ˈsʌmbɑdi/|代:誰か,ある人|Somebody is at the door.|誰かが玄関に来ています。||
+able|/ˈeɪbəl/|形:〜できる,有能な|She is able to drive.|彼女は運転できます。||
+item|/ˈaɪtəm/|名:品物,項目|Check each item on the list.|リストの各項目を確認してください。||
+hour|/ˈaʊɚ/|名:時間,1時間|The movie is two hours long.|その映画は2時間です。||
+side|/saɪd/|名:側,横|the right side of the road|道路の右側||

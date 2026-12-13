@@ -1,0 +1,40 @@
+holiday|/ˈhɑlədeɪ/|名:休日,休暇|a national holiday|国民の祝日||
+dinner|/ˈdɪnɚ/|名:夕食|Dinner is ready.|夕食ができましたよ。||
+fund|/fʌnd/|名:資金,基金|a school building fund|校舎建設の基金||
+sister|/ˈsɪstɚ/|名:姉,妹|My sister plays tennis.|私の姉はテニスをします。||
+noise|/nɔɪz/|名:騒音,物音|Don't make so much noise.|そんなに騒がないでください。||
+push|/pʊʃ/|動:押す|Push the door open.|ドアを押して開けてください。||
+accept|/əkˈsɛpt/|動:受け入れる,受け取る|She accepted my offer.|彼女は私の申し出を受け入れました。||
+police|/pəˈlis/|名:警察|Call the police.|警察を呼んでください。||
+kill|/kɪl/|動:殺す,枯らす|The frost killed the plants.|霜で植物が枯れました。||
+travel|/ˈtrævəl/|動:旅行する;名:旅行|I want to travel abroad.|海外を旅行したいです。||
+explain|/ɪkˈspleɪn/|動:説明する|Please explain the rule.|規則を説明してください。||
+movie|/ˈmuvi/|名:映画|Let's watch a movie.|映画を見ましょう。||
+hair|/hɛr/|名:髪,毛|She has long hair.|彼女は髪が長いです。||
+specific|/spəˈsɪfɪk/|形:具体的な,特定の|a specific example|具体的な例||
+tea|/ti/|名:紅茶,お茶|Would you like some tea?|お茶はいかがですか。||
+hate|/heɪt/|動:ひどく嫌う|I hate cold weather.|寒い天気は大嫌いです。||
+center|/ˈsɛntɚ/|名:中心,センター|the center of the city|市の中心部||
+degree|/dɪˈɡri/|名:度,程度,学位|It's five degrees outside.|外は5度です。||
+choose|/tʃuz/|動:選ぶ|Choose one from these three.|この3つから1つ選んでください。|past=chose,pp=chosen|
+research|/ˈrisɝtʃ/|名:研究,調査|research on sleep|睡眠に関する研究||
+body|/ˈbɑdi/|名:体,身体|Exercise is good for the body.|運動は体に良いです。|pl=bodies|
+rule|/rul/|名:規則,ルール|Follow the rules.|規則を守りなさい。||
+produce|/prəˈdus/|動:生産する,作り出す|This factory produces cars.|この工場は車を生産しています。||
+size|/saɪz/|名:大きさ,サイズ|What size do you wear?|サイズはいくつですか。||
+ahead|/əˈhɛd/|副:前方に,先に|Go ahead.|お先にどうぞ。||
+fill|/fɪl/|動:満たす,いっぱいにする|Fill the glass with water.|コップを水で満たしてください。||
+extra|/ˈɛkstrə/|形:余分の,追加の|an extra blanket|予備の毛布||
+value|/ˈvælju/|名:価値|the value of time|時間の価値||
+bag|/bæɡ/|名:かばん,袋|My bag is heavy.|私のかばんは重いです。||
+stage|/steɪdʒ/|名:舞台,段階|She sang on the stage.|彼女は舞台で歌いました。||
+eye|/aɪ/|名:目|Close your eyes.|目を閉じてください。||
+window|/ˈwɪndoʊ/|名:窓|Open the window, please.|窓を開けてください。||
+park|/pɑrk/|名:公園;動:駐車する|We jog in the park.|私たちは公園でジョギングをします。||
+hot|/hɑt/|形:暑い,熱い|a hot summer day|暑い夏の日|comp=hotter,sup=hottest|
+document|/ˈdɑkjəmənt/|名:書類,文書|Sign this document.|この書類に署名してください。||
+relate|/rɪˈleɪt/|動:関係づける,関連がある|The two events are related.|その二つの出来事は関連しています。||
+evening|/ˈivnɪŋ/|名:夕方,晩|Good evening.|こんばんは。||
+itself|/ɪtˈsɛlf/|代:それ自体|The door closed by itself.|ドアがひとりでに閉まりました。||
+several|/ˈsɛvərəl/|限:いくつかの|I called him several times.|彼に何度か電話しました。||I have ___ questions.|限定詞
+product|/ˈprɑdəkt/|名:製品,産物|a new product|新製品||

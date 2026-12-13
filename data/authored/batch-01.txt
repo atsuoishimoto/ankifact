@@ -1,0 +1,40 @@
+be|/bi/|動:〜である,いる・ある|She is a teacher.|彼女は教師です。|past=was/were,pp=been,ing=being,3rd=is|She wants to ___ a doctor.|動詞
+the|/ðə/|冠:その,例の|The sun is bright.|太陽はまぶしい。||Please open ___ window.|冠詞
+you|/ju/|代:あなた,あなたたち|You look happy.|あなたはうれしそうですね。||
+and|/ænd/|接:〜と,そして|I like tea and coffee.|私は紅茶とコーヒーが好きです。||bread ___ butter|接続詞
+it|/ɪt/|代:それ|It is my bag.|それは私のかばんです。||
+to|/tu/|前:〜へ,〜に|We walk to school.|私たちは学校へ歩いて行きます。||He goes ___ work by bus.|前置詞
+a|/ə/|冠:ある〜,一つの|I have a pen.|私はペンを1本持っています。||She is ___ nurse.|冠詞
+have|/hæv/|動:持っている,食べる|I have two cats.|私は猫を2匹飼っています。|past=had,pp=had,3rd=has|
+of|/əv/|前:〜の|a cup of tea|1杯の紅茶||a glass ___ water|前置詞
+do|/du/|動:する,行う|Do your homework.|宿題をしなさい。|past=did,pp=done,3rd=does|
+not|/nɑt/|副:〜でない|I am not tired.|私は疲れていません。||
+that|/ðæt/|代:あれ,それ;接:〜ということ|That is my house.|あれは私の家です。||
+they|/ðeɪ/|代:彼ら,それら|They are students.|彼らは学生です。||
+we|/wi/|代:私たち|We live in Tokyo.|私たちは東京に住んでいます。||
+in|/ɪn/|前:〜の中に,〜に|The key is in the box.|鍵は箱の中にあります。||The cat is ___ the room.|前置詞
+he|/hi/|代:彼|He is my brother.|彼は私の兄です。||
+know|/noʊ/|動:知っている,わかる|I know his name.|私は彼の名前を知っています。|past=knew,pp=known|
+get|/ɡɛt/|動:手に入れる,得る|I got a new phone.|私は新しい電話を手に入れました。|past=got,pp=gotten|
+go|/ɡoʊ/|動:行く|We go to the park.|私たちは公園へ行きます。|past=went,pp=gone,3rd=goes|
+so|/soʊ/|副:とても,そのように;接:だから|I am so happy.|私はとてもうれしい。||
+this|/ðɪs/|代:これ;限:この|This is my desk.|これは私の机です。|pl=these|
+but|/bʌt/|接:しかし,でも|It is small but strong.|それは小さいけれど丈夫です。||Slow ___ steady.|接続詞
+on|/ɑn/|前:〜の上に,〜に接して|The book is on the desk.|本は机の上にあります。||The cup is ___ the table.|前置詞
+pause|/pɔz/|名:間,小休止;動:一時停止する|After a pause, he spoke.|少し間をおいて、彼は話しました。||
+I|/aɪ/|代:私は,私が|I am a student.|私は学生です。||
+unclear|/ʌnˈklɪr/|形:不明瞭な,はっきりしない|His answer was unclear.|彼の答えははっきりしませんでした。||
+for|/fɔr/|前:〜のために,〜にとって|This gift is for you.|この贈り物はあなたのためのものです。||a present ___ you|前置詞
+think|/θɪŋk/|動:思う,考える|I think it is true.|私はそれは本当だと思います。|past=thought,pp=thought|
+like|/laɪk/|動:好む,好きである;前:〜のような|I like music.|私は音楽が好きです。||
+there|/ðɛr/|副:そこに,そこで|Your bag is there.|あなたのかばんはそこにあります。||
+will|/wɪl/|助:〜するだろう,〜するつもりだ|It will rain tomorrow.|明日は雨が降るでしょう。||It ___ snow tonight.|助動詞
+say|/seɪ/|動:言う|He says hello to everyone.|彼はみんなにあいさつをします。|past=said,pp=said,3rd=says|
+she|/ʃi/|代:彼女|She is my sister.|彼女は私の姉です。||
+what|/wʌt/|代:何|What is this?|これは何ですか。||
+just|/dʒʌst/|副:ちょうど,ただ〜だけ|He just arrived.|彼はちょうど着いたところです。||
+well|/wɛl/|副:上手に,よく;感:ええと|She sings well.|彼女は歌が上手です。|comp=better,sup=best|
+one|/wʌn/|数:1,一つ|I have one question.|質問が一つあります。||
+with|/wɪð/|前:〜と一緒に,〜を使って|Come with me.|私と一緒に来てください。||Cut it ___ a knife.|前置詞
+if|/ɪf/|接:もし〜ならば|If it rains, we stay home.|もし雨なら、私たちは家にいます。||___ you are tired, rest.|接続詞
+at|/æt/|前:〜で,〜に|We meet at the station.|私たちは駅で会います。||School starts ___ nine.|前置詞

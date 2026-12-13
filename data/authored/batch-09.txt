@@ -1,0 +1,40 @@
+level|/ˈlɛvəl/|名:水準,レベル|the water level of the river|川の水位||
+small|/smɔl/|形:小さい|a small village|小さな村||
+line|/laɪn/|名:線,列|Draw a straight line.|まっすぐな線を引いてください。||
+close|/kloʊz/|動:閉める;形:近い|Close the door, please.|ドアを閉めてください。||
+phone|/foʊn/|名:電話|The phone is ringing.|電話が鳴っています。||
+least|/list/|形:最も少ない;副:最も〜でない|at least ten minutes|少なくとも10分||
+under|/ˈʌndɚ/|前:〜の下に|The cat is under the chair.|猫は椅子の下にいます。||Hide ___ the bed.|前置詞
+someone|/ˈsʌmwʌn/|代:誰か|Someone called you.|誰かがあなたに電話してきました。||
+system|/ˈsɪstəm/|名:制度,仕組み|a new ticket system|新しいチケット制度||
+cost|/kɔst/|名:費用;動:費用がかかる|the cost of living|生活費|past=cost,pp=cost|
+state|/steɪt/|名:状態,州;動:述べる|The road is in a bad state.|道路はひどい状態です。||
+sometimes|/ˈsʌmtaɪmz/|副:ときどき|I sometimes cook dinner.|私はときどき夕食を作ります。||
+paper|/ˈpeɪpɚ/|名:紙,新聞|a piece of paper|1枚の紙||
+top|/tɑp/|名:頂上,一番上|the top of the mountain|山の頂上||
+concern|/kənˈsɝn/|名:心配,関心事;動:関係する|There is no cause for concern.|心配する理由はありません。||
+since|/sɪns/|前:〜以来;接:〜なので|I have lived here since 2010.|2010年からここに住んでいます。||He has been busy ___ Monday.|前置詞
+order|/ˈɔrdɚ/|名:注文,順序;動:注文する|May I take your order?|ご注文をお伺いしましょうか。||
+government|/ˈɡʌvɚnmənt/|名:政府|The government made a new rule.|政府は新しい規則を作りました。||
+sound|/saʊnd/|名:音;動:〜に聞こえる|I heard a strange sound.|変な音が聞こえました。||
+tomorrow|/təˈmɔroʊ/|副:明日|See you tomorrow.|また明日。||
+service|/ˈsɝvɪs/|名:サービス,業務|The service at this hotel is good.|このホテルのサービスは良いです。||
+wrong|/rɔŋ/|形:間違った,悪い|This answer is wrong.|この答えは間違っています。||
+lose|/luz/|動:失う,負ける|Don't lose your key.|鍵をなくさないでください。|past=lost,pp=lost|
+easy|/ˈizi/|形:簡単な,楽な|This quiz is easy.|このクイズは簡単です。|comp=easier,sup=easiest|
+water|/ˈwɔtɚ/|名:水|Drink a lot of water.|水をたくさん飲みなさい。||
+program|/ˈproʊɡræm/|名:番組,プログラム|a TV program about space|宇宙についてのテレビ番組||
+parent|/ˈpɛrənt/|名:親|My parents are teachers.|私の両親は教師です。||
+break|/breɪk/|動:壊す,折る;名:休憩|Don't break the glass.|ガラスを割らないでください。|past=broke,pp=broken|
+agree|/əˈɡri/|動:同意する,賛成する|I agree with you.|あなたに賛成です。||
+business|/ˈbɪznəs/|名:商売,仕事|Business is going well.|商売は順調です。||
+within|/wɪˈðɪn/|前:〜以内に|Finish it within an hour.|1時間以内に終わらせてください。||Reply ___ three days.|前置詞
+door|/dɔr/|名:ドア,戸|Please close the door.|ドアを閉めてください。||
+drive|/draɪv/|動:運転する|My mother drives to work.|母は車で通勤しています。|past=drove,pp=driven|
+sense|/sɛns/|名:感覚,意味|That makes sense.|それは理にかなっています。||
+stand|/stænd/|動:立つ,我慢する|Stand up, please.|立ってください。|past=stood,pp=stood|
+basically|/ˈbeɪsɪkli/|副:基本的に,要するに|Basically, I agree.|基本的には賛成です。||
+process|/ˈprɑsɛs/|名:過程,工程|the process of making bread|パンを作る工程||
+hold|/hoʊld/|動:持つ,開催する|Hold my bag, please.|かばんを持っていてください。|past=held,pp=held|
+cut|/kʌt/|動:切る|Cut the paper in half.|紙を半分に切ってください。|past=cut,pp=cut|
+moment|/ˈmoʊmənt/|名:瞬間,ちょっとの間|Just a moment, please.|少々お待ちください。||

@@ -1,0 +1,40 @@
+all|/ɔl/|限:すべての;代:すべて|All students passed.|学生は全員合格しました。||
+about|/əˈbaʊt/|前:〜について;副:およそ|a book about animals|動物についての本||Tell me ___ your trip.|前置詞
+or|/ɔr/|接:または,〜か〜|tea or coffee|紅茶かコーヒー||Tea ___ coffee?|接続詞
+as|/æz/|前:〜として;接:〜のように,〜なので|She works as a nurse.|彼女は看護師として働いています。||He works ___ a teacher.|前置詞
+would|/wʊd/|助:〜だろう,〜したものだ|I thought it would rain.|雨が降るだろうと思いました。||I ___ like some tea.|助動詞
+then|/ðɛn/|副:それから,そのとき|We ate, and then slept.|私たちは食べて、それから眠りました。||
+because|/bɪˈkɔz/|接:〜なので,なぜなら|I stayed home because I was sick.|病気だったので家にいました。||I'm tired ___ I ran.|接続詞
+right|/raɪt/|形:正しい;名:右|Your answer is right.|あなたの答えは正しいです。||
+can|/kæn/|助:〜できる|I can swim.|私は泳げます。|past=could|She ___ speak French.|助動詞
+no|/noʊ/|副:いいえ;限:一つもない|No, thank you.|いいえ、結構です。||
+up|/ʌp/|副:上へ,上に|Look up at the sky.|空を見上げてください。||
+mean|/min/|動:意味する|What does this word mean?|この単語はどういう意味ですか。|past=meant,pp=meant|
+out|/aʊt/|副:外へ,外に|He went out.|彼は外出しました。||
+see|/si/|動:見える,見る|I see a bird.|鳥が見えます。|past=saw,pp=seen|
+thing|/θɪŋ/|名:もの,こと|What is that thing?|あれは何ですか。||
+yes|/jɛs/|副:はい,ええ|Yes, I agree.|はい、賛成です。||
+when|/wɛn/|副:いつ;接:〜するとき|When is your birthday?|誕生日はいつですか。||
+really|/ˈrɪli/|副:本当に|It is really cold today.|今日は本当に寒いです。||
+want|/wɑnt/|動:欲しい,〜したい|I want a new bike.|新しい自転車が欲しいです。||
+come|/kʌm/|動:来る|Come here, please.|こちらに来てください。|past=came,pp=come|
+now|/naʊ/|副:今,すぐに|I am busy now.|私は今忙しいです。||
+some|/sʌm/|限:いくつかの,いくらかの|I bought some apples.|リンゴをいくつか買いました。||I need ___ water.|限定詞
+good|/ɡʊd/|形:良い,上手な|This is a good book.|これは良い本です。|comp=better,sup=best|
+from|/frʌm/|前:〜から|I am from Japan.|私は日本の出身です。||a letter ___ my friend|前置詞
+time|/taɪm/|名:時間,時刻|I have no time today.|今日は時間がありません。||
+people|/ˈpipəl/|名:人々|Many people visit here.|多くの人々がここを訪れます。||
+very|/ˈvɛri/|副:とても,非常に|This cake is very sweet.|このケーキはとても甘いです。||
+yeah|/jɛə/|副:うん,ええ|Yeah, that's true.|うん、そのとおりだね。||
+make|/meɪk/|動:作る|I make breakfast every day.|私は毎日朝食を作ります。|past=made,pp=made|
+look|/lʊk/|動:見る,〜に見える|Look at this picture.|この写真を見てください。||
+two|/tu/|数:2,二つ|I have two brothers.|私には兄弟が2人います。||
+take|/teɪk/|動:取る,持っていく|Take an umbrella with you.|傘を持っていってください。|past=took,pp=taken|
+here|/hɪr/|副:ここに,ここで|Please sit here.|ここに座ってください。||
+which|/wɪtʃ/|代:どちら,どれ|Which do you like?|どちらが好きですか。||
+could|/kʊd/|助:〜できた,〜かもしれない|I could not sleep last night.|昨夜は眠れませんでした。||___ you help me?|助動詞
+work|/wɝk/|動:働く;名:仕事|He works at a bank.|彼は銀行で働いています。||
+more|/mɔr/|副:もっと;限:より多くの|Please speak more slowly.|もっとゆっくり話してください。||
+who|/hu/|代:誰|Who is that man?|あの男の人は誰ですか。||
+other|/ˈʌðɚ/|形:他の,別の|Show me the other one.|もう一方を見せてください。||
+laugh|/læf/|動:笑う;名:笑い|The baby laughed happily.|赤ちゃんはうれしそうに笑いました。||

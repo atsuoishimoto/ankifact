@@ -1,0 +1,40 @@
+office|/ˈɔfɪs/|名:事務所,会社|My office is on the fifth floor.|私の職場は5階にあります。||
+possible|/ˈpɑsəbəl/|形:可能な,あり得る|Is it possible to change the date?|日付を変えることはできますか。||
+fifteen|/ˌfɪfˈtin/|数:15|fifteen minutes later|15分後||
+sign|/saɪn/|名:標識,しるし;動:署名する|Follow the road signs.|道路標識に従ってください。||
+face|/feɪs/|名:顔|Wash your face.|顔を洗いなさい。||
+draw|/drɔ/|動:描く,引く|Draw a circle.|円を描いてください。|past=drew,pp=drawn|
+low|/loʊ/|形:低い|a low price|低い価格||
+although|/ɔlˈðoʊ/|接:〜だけれども|Although it rained, we went out.|雨が降ったけれど、私たちは出かけました。||___ he is rich, he is not happy.|接続詞
+dog|/dɔɡ/|名:犬|The dog is barking.|犬がほえています。||
+present|/ˈprɛzənt/|名:贈り物,現在;形:出席している|a birthday present|誕生日プレゼント||
+amount|/əˈmaʊnt/|名:量,金額|a large amount of water|大量の水||
+market|/ˈmɑrkɪt/|名:市場|We buy fish at the market.|私たちは市場で魚を買います。||
+sing|/sɪŋ/|動:歌う|She sings very well.|彼女は歌がとても上手です。|past=sang,pp=sung|
+save|/seɪv/|動:救う,ためる,節約する|Save money for the trip.|旅行のためにお金をためなさい。||
+game|/ɡeɪm/|名:試合,ゲーム|We won the game.|私たちは試合に勝ちました。||
+lovely|/ˈlʌvli/|形:すてきな,美しい|What a lovely day!|なんてすてきな日でしょう。||
+choice|/tʃɔɪs/|名:選択,選択肢|You made a good choice.|良い選択をしましたね。||
+ready|/ˈrɛdi/|形:用意ができた|Are you ready?|準備はいいですか。||
+food|/fud/|名:食べ物|Japanese food is popular.|日本の食べ物は人気があります。||
+die|/daɪ/|動:死ぬ|The flowers died in the cold.|花は寒さで枯れました。|past=died,pp=died,ing=dying|
+health|/hɛlθ/|名:健康|Smoking is bad for your health.|喫煙は健康に悪いです。||
+color|/ˈkʌlɚ/|名:色|What color do you like?|何色が好きですか。||
+community|/kəˈmjunəti/|名:地域社会,共同体|a small farming community|小さな農村の共同体||
+mathematics|/ˌmæθəˈmætɪks/|名:数学|Mathematics is my favorite subject.|数学は私の好きな教科です。||
+miss|/mɪs/|動:逃す,〜がいなくて寂しい|I missed the last train.|終電を逃しました。||
+address|/ˈædrɛs/|名:住所|Write your address here.|ここに住所を書いてください。||
+town|/taʊn/|名:町|a small town by the sea|海辺の小さな町||
+win|/wɪn/|動:勝つ,獲得する|Our team won the match.|私たちのチームが試合に勝ちました。|past=won,pp=won|
+foot|/fʊt/|名:足,フィート|My foot hurts.|足が痛いです。|pl=feet|
+raise|/reɪz/|動:上げる,育てる|Raise your hand if you know.|わかる人は手を挙げてください。||
+discuss|/dɪˈskʌs/|動:話し合う,議論する|Let's discuss the problem.|その問題について話し合いましょう。||
+committee|/kəˈmɪti/|名:委員会|the school committee|学校の委員会||
+pull|/pʊl/|動:引く,引っ張る|Pull the door open.|ドアを引いて開けてください。||
+box|/bɑks/|名:箱|a box of chocolates|チョコレートの箱||
+dear|/dɪr/|形:親愛なる,大切な|Dear Mr. Smith|親愛なるスミス様||
+consider|/kənˈsɪdɚ/|動:よく考える,検討する|Please consider my offer.|私の提案を検討してください。||
+rest|/rɛst/|名:休息,残り;動:休む|Take a rest.|休憩してください。||
+increase|/ɪnˈkris/|動:増える,増やす|The population is increasing.|人口は増えています。||
+nobody|/ˈnoʊbɑdi/|代:誰も〜ない|Nobody knows the answer.|誰も答えを知りません。||
+computer|/kəmˈpjutɚ/|名:コンピューター|I use a computer every day.|私は毎日コンピューターを使います。||

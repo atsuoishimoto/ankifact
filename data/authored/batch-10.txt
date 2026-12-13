@@ -1,0 +1,40 @@
+girl|/ɡɝl/|名:女の子,少女|The girl has a red hat.|その女の子は赤い帽子をかぶっています。||
+past|/pæst/|名:過去;前:〜を過ぎて|Forget the past.|過去のことは忘れなさい。||
+without|/wɪˈðaʊt/|前:〜なしで|I drink coffee without sugar.|私は砂糖なしでコーヒーを飲みます。||Don't go out ___ a coat.|前置詞
+learn|/lɝn/|動:学ぶ,覚える|We learn English at school.|私たちは学校で英語を学びます。||
+young|/jʌŋ/|形:若い|a young singer|若い歌手||
+anybody|/ˈɛnibɑdi/|代:誰か,誰でも|Is anybody home?|誰か家にいますか。||
+teacher|/ˈtitʃɚ/|名:先生,教師|Our teacher is kind.|私たちの先生は優しいです。||
+become|/bɪˈkʌm/|動:〜になる|She became a doctor.|彼女は医者になりました。|past=became,pp=become|
+member|/ˈmɛmbɚ/|名:一員,会員|I am a member of the club.|私はそのクラブの会員です。||
+train|/treɪn/|名:電車,列車|The train is crowded.|電車は混んでいます。||
+class|/klæs/|名:授業,クラス|Our class starts at nine.|授業は9時に始まります。||
+forty|/ˈfɔrti/|数:40|He is about forty.|彼は40歳くらいです。||
+company|/ˈkʌmpəni/|名:会社|She works for a big company.|彼女は大企業で働いています。||
+begin|/bɪˈɡɪn/|動:始める,始まる|The concert begins soon.|コンサートはもうすぐ始まります。|past=began,pp=begun|
+fine|/faɪn/|形:元気な,すばらしい|I'm fine, thank you.|元気です、ありがとう。||
+support|/səˈpɔrt/|動:支える,支援する;名:支援|My family supports me.|家族は私を支えてくれます。||
+head|/hɛd/|名:頭|My head hurts.|頭が痛いです。||
+world|/wɝld/|名:世界|a map of the world|世界地図||
+nineteen|/ˌnaɪnˈtin/|数:19|She is nineteen years old.|彼女は19歳です。||
+dad|/dæd/|名:お父さん,パパ|My dad likes fishing.|父は釣りが好きです。||
+view|/vju/|名:眺め,見方|The view from here is beautiful.|ここからの眺めは美しいです。||
+decide|/dɪˈsaɪd/|動:決める,決心する|I decided to study abroad.|留学することに決めました。||
+finish|/ˈfɪnɪʃ/|動:終える,終わる|Finish your homework first.|まず宿題を終わらせなさい。||
+expect|/ɪkˈspɛkt/|動:予期する,期待する|I expect good news.|良い知らせを期待しています。||
+particular|/pɚˈtɪkjəlɚ/|形:特定の,特別な|on that particular day|特にその日に||
+percent|/pɚˈsɛnt/|名:パーセント|Ten percent of students walk.|学生の10パーセントが歩いて通います。||
+shop|/ʃɑp/|名:店|The shop sells flowers.|その店は花を売っています。||
+situation|/ˌsɪtʃuˈeɪʃən/|名:状況,事態|a difficult situation|難しい状況||
+involve|/ɪnˈvɑlv/|動:含む,巻き込む|The job involves a lot of travel.|その仕事は出張が多いです。||
+check|/tʃɛk/|動:確認する,調べる|Check your answers.|答えを確認しなさい。||
+along|/əˈlɔŋ/|前:〜に沿って|Walk along the river.|川に沿って歩いてください。||trees ___ the street|前置詞
+full|/fʊl/|形:いっぱいの,満ちた|The glass is full of milk.|コップは牛乳でいっぱいです。||
+form|/fɔrm/|名:用紙,形;動:形づくる|Fill in this form.|この用紙に記入してください。||
+sell|/sɛl/|動:売る|They sell fresh fruit.|彼らは新鮮な果物を売っています。|past=sold,pp=sold|
+story|/ˈstɔri/|名:物語,話|Tell me a story.|お話をしてください。||
+certain|/ˈsɝtən/|形:確信している,ある特定の|I am certain of his success.|彼の成功を確信しています。||
+local|/ˈloʊkəl/|形:地元の,その土地の|local food|地元の食べ物||
+ring|/rɪŋ/|動:鳴る;名:指輪|The bell rang twice.|ベルが2回鳴りました。|past=rang,pp=rung|
+figure|/ˈfɪɡjɚ/|名:数字,姿;動:考える|Look at the figures in the report.|報告書の数字を見てください。||
+twelve|/twɛlv/|数:12|There are twelve months in a year.|1年には12の月があります。||

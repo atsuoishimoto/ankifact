@@ -1,0 +1,40 @@
+reason|/ˈrizən/|名:理由,わけ|Tell me the reason.|理由を教えてください。||
+yet|/jɛt/|副:まだ(〜ない),もう|I haven't finished yet.|まだ終わっていません。||
+walk|/wɔk/|動:歩く|We walk to the station.|私たちは駅まで歩きます。||
+either|/ˈiðɚ/|限:どちらかの;副:〜もまた(…ない)|You can take either bus.|どちらのバスに乗ってもいいです。||___ day is fine with me.|限定詞
+wait|/weɪt/|動:待つ|Please wait here.|ここで待っていてください。||
+already|/ɔlˈrɛdi/|副:すでに,もう|The train has already left.|電車はもう出発しました。||
+person|/ˈpɝsən/|名:人,人間|She is a kind person.|彼女は親切な人です。|pl=people|
+open|/ˈoʊpən/|動:開ける;形:開いた|Open the window, please.|窓を開けてください。||
+once|/wʌns/|副:一度,かつて|I visit there once a year.|年に一度そこを訪れます。||
+deal|/dil/|名:取引;動:対処する|It's a deal.|それで決まりです。|past=dealt,pp=dealt|
+report|/rɪˈpɔrt/|名:報告,レポート;動:報告する|I wrote a report on whales.|クジラについてのレポートを書きました。||
+stop|/stɑp/|動:止まる,やめる|The bus stopped suddenly.|バスは突然止まりました。||
+hand|/hænd/|名:手|Raise your hand.|手を挙げてください。||
+alright|/ɔlˈraɪt/|形:大丈夫な,申し分ない|Are you alright?|大丈夫ですか。||
+example|/ɪɡˈzæmpəl/|名:例,手本|Give me an example.|例を挙げてください。||
+cause|/kɔz/|名:原因;動:引き起こす|the cause of the fire|火事の原因||
+information|/ˌɪnfɚˈmeɪʃən/|名:情報|I need more information.|もっと情報が必要です。||
+please|/pliz/|副:どうぞ,お願いします|Please come in.|どうぞお入りください。||
+exactly|/ɪɡˈzæktli/|副:正確に,まさに|That's exactly right.|まさにそのとおりです。||
+ago|/əˈɡoʊ/|副:〜前に|I came here two years ago.|2年前にここへ来ました。||
+room|/rum/|名:部屋|My room is on the second floor.|私の部屋は2階にあります。||
+answer|/ˈænsɚ/|名:答え;動:答える|Write your answer here.|ここに答えを書いてください。||
+spend|/spɛnd/|動:費やす,過ごす|I spent all my money.|お金を全部使ってしまいました。|past=spent,pp=spent|
+stay|/steɪ/|動:滞在する,とどまる|We stayed at a hotel.|私たちはホテルに泊まりました。||
+rather|/ˈræðɚ/|副:むしろ,かなり|It is rather cold.|かなり寒いです。||
+certainly|/ˈsɝtənli/|副:確かに,もちろん|Certainly, sir.|かしこまりました。||
+breath|/brɛθ/|名:息,呼吸|Take a deep breath.|深呼吸をしてください。||
+while|/waɪl/|接:〜する間に;名:しばらく|I read while I waited.|待っている間、本を読みました。||He came ___ I was out.|接続詞
+everybody|/ˈɛvribɑdi/|代:みんな,誰でも|Everybody likes her.|みんな彼女が好きです。||
+clear|/klɪr/|形:はっきりした,澄んだ|The sky is clear today.|今日は空が澄んでいます。||
+eat|/it/|動:食べる|Let's eat lunch.|昼食を食べましょう。|past=ate,pp=eaten|
+perhaps|/pɚˈhæps/|副:もしかすると,たぶん|Perhaps he forgot.|もしかすると彼は忘れたのかもしれません。||
+early|/ˈɝli/|副:早く;形:早い|I get up early.|私は早起きです。||
+care|/kɛr/|名:世話,注意;動:気にかける|Take care of yourself.|お体に気をつけてください。||
+pick|/pɪk/|動:選ぶ,摘む|Pick a card.|カードを1枚選んでください。||
+type|/taɪp/|名:型,タイプ|What type of car is that?|あれはどんなタイプの車ですか。||
+matter|/ˈmætɚ/|名:問題,事柄|What's the matter?|どうしたのですか。||
+such|/sʌtʃ/|限:そのような|Don't say such things.|そんなことを言わないでください。||I've never seen ___ a big dog.|限定詞
+until|/ənˈtɪl/|前:〜まで(ずっと)|Wait until noon.|正午まで待ってください。||Stay here ___ five.|前置詞
+hope|/hoʊp/|動:望む,願う|I hope you get well soon.|早く良くなりますように。||

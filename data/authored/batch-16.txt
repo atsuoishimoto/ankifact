@@ -1,0 +1,40 @@
+news|/nuz/|名:ニュース,知らせ|I have good news.|良い知らせがあります。||
+bottom|/ˈbɑtəm/|名:底,一番下|the bottom of the sea|海の底||
+strong|/strɔŋ/|形:強い|strong wind|強い風||
+note|/noʊt/|名:メモ,注釈|Take notes in class.|授業中はメモを取りなさい。||
+step|/stɛp/|名:一歩,段階|Watch your step.|足元に気をつけてください。||
+subject|/ˈsʌbdʒɪkt/|名:教科,主題|My favorite subject is music.|好きな教科は音楽です。||
+clean|/klin/|形:きれいな,清潔な;動:掃除する|clean water|きれいな水||
+wife|/waɪf/|名:妻|His wife is a pianist.|彼の妻はピアニストです。|pl=wives|
+machine|/məˈʃin/|名:機械|a washing machine|洗濯機||
+cool|/kul/|形:涼しい,かっこいい|a cool morning|涼しい朝||
+drop|/drɑp/|動:落とす,落ちる;名:しずく|I dropped my phone.|電話を落としてしまいました。||
+land|/lænd/|名:土地,陸;動:着陸する|They bought some land.|彼らは土地を買いました。||
+period|/ˈpɪriəd/|名:期間,時代|a long period of rain|長雨の期間||
+bother|/ˈbɑðɚ/|動:悩ます,邪魔をする|Sorry to bother you.|お邪魔してすみません。||
+development|/dɪˈvɛləpmənt/|名:発展,開発|the development of the town|町の発展||
+detail|/ˈditeɪl/|名:詳細,細部|Tell me the details.|詳細を教えてください。||
+marry|/ˈmæri/|動:結婚する|She married a teacher.|彼女は教師と結婚しました。|past=married,pp=married,3rd=marries|
+power|/ˈpaʊɚ/|名:力,電力|The storm cut the power.|嵐で停電しました。||
+tax|/tæks/|名:税金|The price includes tax.|価格は税込みです。||
+benefit|/ˈbɛnəfɪt/|名:利益,恩恵|the benefits of exercise|運動の効用||
+cold|/koʊld/|形:寒い,冷たい;名:風邪|a cold winter|寒い冬||
+imagine|/ɪˈmædʒɪn/|動:想像する|Imagine life without phones.|電話のない生活を想像してみてください。||
+vote|/voʊt/|動:投票する;名:投票|We voted for the plan.|私たちはその案に投票しました。||
+hang|/hæŋ/|動:掛ける,つるす|Hang your coat here.|コートをここに掛けてください。|past=hung,pp=hung|
+education|/ˌɛdʒəˈkeɪʃən/|名:教育|free education|無償の教育||
+anyone|/ˈɛniwʌn/|代:誰か,誰でも|Does anyone know him?|誰か彼を知っていますか。||
+national|/ˈnæʃənəl/|形:国の,国民の|a national holiday|国民の祝日||
+fire|/ˈfaɪɚ/|名:火,火事|Fire is dangerous.|火は危険です。||
+council|/ˈkaʊnsəl/|名:議会,評議会|the city council|市議会||
+instead|/ɪnˈstɛd/|副:その代わりに|I'll have tea instead.|代わりに紅茶をいただきます。||
+bill|/bɪl/|名:請求書,紙幣|Can I have the bill, please?|お勘定をお願いします。||
+catch|/kætʃ/|動:捕まえる,(乗り物に)間に合う|Catch the ball.|ボールを捕ってください。|past=caught,pp=caught|
+tend|/tɛnd/|動:〜する傾向がある|He tends to talk fast.|彼は早口になりがちです。||
+account|/əˈkaʊnt/|名:口座,説明|a bank account|銀行口座||
+statement|/ˈsteɪtmənt/|名:声明,述べたこと|an official statement|公式声明||
+board|/bɔrd/|名:板,委員会|Write it on the board.|それを黒板に書いてください。||
+summer|/ˈsʌmɚ/|名:夏|Summer is my favorite season.|夏は私の大好きな季節です。||
+text|/tɛkst/|名:本文,文章|Read the text aloud.|本文を声に出して読みなさい。||
+brother|/ˈbrʌðɚ/|名:兄,弟|My brother is tall.|私の兄は背が高いです。||
+fairly|/ˈfɛrli/|副:かなり,公平に|The test was fairly easy.|テストはかなり簡単でした。||

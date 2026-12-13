@@ -1,0 +1,40 @@
+where|/wɛr/|副:どこに,どこで|Where do you live?|どこに住んでいますか。||
+use|/juz/|動:使う,利用する|May I use your pen?|あなたのペンを使ってもいいですか。||
+something|/ˈsʌmθɪŋ/|代:何か,あるもの|I want something to drink.|何か飲み物が欲しいです。||
+how|/haʊ/|副:どのように,どれくらい|How do you go to school?|どうやって学校に行きますか。||
+back|/bæk/|副:戻って;名:背中,後ろ|Come back soon.|すぐに戻ってきてください。||
+year|/jɪr/|名:年,1年|A year has twelve months.|1年には12の月があります。||
+by|/baɪ/|前:〜によって,〜のそばに|I go to work by train.|私は電車で通勤しています。||a book written ___ him|前置詞
+any|/ˈɛni/|限:何か,少しの〜も|Do you have any questions?|何か質問はありますか。||Do you have ___ money?|限定詞
+lot|/lɑt/|名:たくさん|I have a lot of books.|私はたくさんの本を持っています。||
+way|/weɪ/|名:方法,道|This is the best way.|これが一番良い方法です。||
+put|/pʊt/|動:置く|Put the cup on the table.|カップをテーブルに置いてください。|past=put,pp=put|
+down|/daʊn/|副:下へ,下に|Sit down, please.|座ってください。||
+give|/ɡɪv/|動:与える,あげる|I gave him a present.|私は彼にプレゼントをあげました。|past=gave,pp=given|
+sort|/sɔrt/|名:種類;動:分類する|What sort of music do you like?|どんな種類の音楽が好きですか。||
+three|/θri/|数:3,三つ|I have three sisters.|私には姉妹が3人います。||
+much|/mʌtʃ/|副:とても,大いに;限:多くの|Thank you very much.|どうもありがとうございます。|comp=more,sup=most|
+actually|/ˈæktʃuəli/|副:実は,実際に|Actually, I don't know him.|実は、私は彼を知りません。||
+need|/nid/|動:必要とする|I need your help.|あなたの助けが必要です。||
+talk|/tɔk/|動:話す,しゃべる|Let's talk about the plan.|計画について話しましょう。||
+kind|/kaɪnd/|名:種類;形:親切な|What kind of food do you like?|どんな種類の食べ物が好きですか。||
+tell|/tɛl/|動:伝える,教える|Tell me your name.|あなたの名前を教えてください。|past=told,pp=told|
+only|/ˈoʊnli/|副:〜だけ,たった|I have only one coin.|私はコインを1枚しか持っていません。||
+should|/ʃʊd/|助:〜すべきだ,〜したほうがよい|You should sleep early.|早く寝たほうがいいですよ。||You ___ see a doctor.|助動詞
+over|/ˈoʊvɚ/|前:〜の上に,〜を越えて|A bridge goes over the river.|橋が川の上に架かっています。||Jump ___ the fence.|前置詞
+little|/ˈlɪtəl/|形:小さい,少しの|a little dog|小さな犬|comp=less,sup=least|
+day|/deɪ/|名:日,1日|Have a nice day.|良い一日を。||
+into|/ˈɪntu/|前:〜の中へ|He walked into the room.|彼は部屋の中へ入っていきました。||Pour milk ___ the cup.|前置詞
+bit|/bɪt/|名:少し,わずか|I'm a bit tired.|私は少し疲れています。||
+try|/traɪ/|動:試す,やってみる|Try this cake.|このケーキを食べてみてください。|past=tried,pp=tried,3rd=tries|
+why|/waɪ/|副:なぜ|Why are you late?|なぜ遅れたのですか。||
+okay|/oʊˈkeɪ/|形:大丈夫な,問題ない|Everything is okay.|すべて大丈夫です。||
+off|/ɔf/|副:離れて,外れて|Turn off the light.|電気を消してください。||
+first|/fɝst/|形:最初の;副:まず|the first train|始発電車||
+than|/ðæn/|接:〜よりも|He is taller than me.|彼は私より背が高いです。||She is older ___ I am.|接続詞
+too|/tu/|副:〜もまた,あまりに〜すぎる|I like cats too.|私も猫が好きです。||
+five|/faɪv/|数:5,五つ|It starts at five.|それは5時に始まります。||
+let|/lɛt/|動:〜させる,許す|Let me help you.|手伝わせてください。|past=let,pp=let|
+call|/kɔl/|動:呼ぶ,電話する|Call me tonight.|今夜電話してください。||
+four|/fɔr/|数:4,四つ|A dog has four legs.|犬には脚が4本あります。||
+last|/læst/|形:最後の,この前の|the last page|最後のページ||

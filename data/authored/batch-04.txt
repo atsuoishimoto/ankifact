@@ -1,0 +1,40 @@
+start|/stɑrt/|動:始める,始まる|The movie starts at seven.|映画は7時に始まります。||
+quite|/kwaɪt/|副:かなり,まったく|It is quite cold today.|今日はかなり寒いです。||
+still|/stɪl/|副:まだ,それでも|He is still sleeping.|彼はまだ眠っています。||
+find|/faɪnd/|動:見つける|I found my key.|鍵を見つけました。|past=found,pp=found|
+probably|/ˈprɑbəbli/|副:たぶん,おそらく|It will probably rain.|たぶん雨が降るでしょう。||
+even|/ˈivən/|副:〜でさえ|Even a child can do it.|子どもでさえそれができます。||
+might|/maɪt/|助:〜かもしれない|It might snow tonight.|今夜は雪が降るかもしれません。||She ___ be at home.|助動詞
+through|/θru/|前:〜を通って|The train went through a tunnel.|列車はトンネルを通り抜けました。||Walk ___ the park.|前置詞
+point|/pɔɪnt/|名:要点,点|That is a good point.|それは良い指摘です。||
+anything|/ˈɛniθɪŋ/|代:何か,何でも|Do you need anything?|何か必要ですか。||
+laughter|/ˈlæftɚ/|名:笑い,笑い声|The room was full of laughter.|部屋は笑い声であふれていました。||
+week|/wik/|名:週,1週間|See you next week.|また来週会いましょう。||
+before|/bɪˈfɔr/|前:〜の前に|Wash your hands before dinner.|夕食の前に手を洗いなさい。||Brush your teeth ___ bed.|前置詞
+again|/əˈɡɛn/|副:再び,もう一度|Please say it again.|もう一度言ってください。||
+problem|/ˈprɑbləm/|名:問題|No problem.|問題ありません。||
+never|/ˈnɛvɚ/|副:決して〜ない,一度も〜ない|I never eat meat.|私は決して肉を食べません。||
+same|/seɪm/|形:同じ|We go to the same school.|私たちは同じ学校に通っています。||
+big|/bɪɡ/|形:大きい|an elephant is a big animal|ゾウは大きな動物です|comp=bigger,sup=biggest|
+feel|/fil/|動:感じる|I feel happy today.|今日は幸せな気分です。|past=felt,pp=felt|
+ask|/æsk/|動:尋ねる,頼む|May I ask a question?|質問してもいいですか。||
+question|/ˈkwɛstʃən/|名:質問,問題|That is a difficult question.|それは難しい質問です。||
+also|/ˈɔlsoʊ/|副:〜もまた,さらに|She also plays the piano.|彼女はピアノも弾きます。||
+different|/ˈdɪfərənt/|形:違う,さまざまな|We have different ideas.|私たちは違う考えを持っています。||
+sure|/ʃʊr/|形:確信して,確かな|I am sure he will come.|彼はきっと来ると思います。||
+long|/lɔŋ/|形:長い|a long river|長い川||
+always|/ˈɔlweɪz/|副:いつも,常に|She always smiles.|彼女はいつも笑顔です。||
+school|/skul/|名:学校|Our school is near the park.|私たちの学校は公園の近くにあります。||
+happen|/ˈhæpən/|動:起こる,生じる|What happened here?|ここで何が起こったのですか。||
+course|/kɔrs/|名:講座,進路|I take an English course.|私は英語の講座を受けています。||
+keep|/kip/|動:保つ,持ち続ける|Keep the door open.|ドアを開けたままにしてください。|past=kept,pp=kept|
+another|/əˈnʌðɚ/|限:もう一つの,別の|Have another cup of tea.|もう1杯お茶をどうぞ。||
+nice|/naɪs/|形:すてきな,親切な|What a nice dress!|なんてすてきな服でしょう。||
+read|/rid/|動:読む|I read a book every night.|私は毎晩本を読みます。|past=read,pp=read|
+hundred|/ˈhʌndrəd/|数:100|This tree is a hundred years old.|この木は樹齢100年です。||
+leave|/liv/|動:去る,出発する|The bus leaves at eight.|バスは8時に出発します。|past=left,pp=left|
+many|/ˈmɛni/|限:多くの,たくさんの|Many birds fly south.|多くの鳥が南へ飛んでいきます。|comp=more,sup=most|
+after|/ˈæftɚ/|前:〜の後に|Let's play after lunch.|昼食の後に遊びましょう。||Rest ___ dinner.|前置詞
+thank|/θæŋk/|動:感謝する|Thank you for your help.|手伝ってくれてありがとう。||
+meet|/mit/|動:会う|Nice to meet you.|はじめまして。|past=met,pp=met|
+stuff|/stʌf/|名:もの,持ち物|Put your stuff in the box.|持ち物を箱に入れてください。||
