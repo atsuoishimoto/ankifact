@@ -14,8 +14,8 @@ import {
 } from './engine.js';
 import { buildExport, exportFilename, validateImport, applyImport } from './backup.js';
 
-const APP_VERSION = '0.1.1';
-const APP_UPDATED_AT = '2026-12-23 13:25 JST'; // 再公開時に更新する
+const APP_VERSION = '0.1.2';
+const APP_UPDATED_AT = '2026-12-23 13:43 JST'; // 再公開時に更新する
 const SET_REGISTRY = [
   { id: 'ngsl-spoken-1.2', setUrl: 'data/set-ngsl-spoken-1.2.json', quizUrl: 'data/quiz-ngsl-spoken-1.2.json' },
 ];
@@ -722,13 +722,18 @@ function buildChoicesBox(q) {
       el('span', { class: 'choice-mark', 'aria-hidden': 'true', text: '' }),
       el('span', { text: text })));
   });
-  box.appendChild(el('button', {
-    class: 'btn choice',
-    onclick: () => onAnswer('unknown'),
-  },
-    el('span', { class: 'choice-mark', 'aria-hidden': 'true', text: '' }),
-    el('span', { text: 'わからない' })));
   return box;
+}
+
+// 「わからない」はパネルの下に単独で配置する
+function buildUnknownButton() {
+  return el('div', { class: 'unknown-box' },
+    el('button', {
+      class: 'btn choice',
+      onclick: () => onAnswer('unknown'),
+    },
+      el('span', { class: 'choice-mark', 'aria-hidden': 'true', text: '' }),
+      el('span', { text: 'わからない' })));
 }
 
 // 出題画面(未回答)
@@ -742,6 +747,7 @@ function buildQuestionScreen() {
   const card = buildPromptCard(q, w);
   card.appendChild(buildChoicesBox(q));
   wrap.appendChild(card);
+  wrap.appendChild(buildUnknownButton());
   return wrap;
 }
 

@@ -278,6 +278,8 @@ main {
   overflow-wrap: anywhere;
 }
 .choice-mark { width: 1.2em; font-weight: 700; flex: none; }
+/* 「わからない」: 選択肢パネルの下に単独で置く */
+.unknown-box { display: flex; flex-direction: column; }
 .choice.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--text); }
 .choice.correct .choice-mark { color: var(--ok); }
 .choice.wrong { background: var(--bad-soft); border-color: var(--bad); }
