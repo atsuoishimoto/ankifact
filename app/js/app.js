@@ -48,6 +48,7 @@ const S = {
   progress: new Map(),
   misplaced: new Map(),
   statsDays: {},
+  recentAsks: {},        // wordId -> [出題時刻(エポックms)] 直近24時間分
   session: null,
   tts: null,
   downloads: null,
@@ -136,7 +137,9 @@ function loadActiveSetState() {
   const { states, misplaced } = mergeProgress(S.store, setId, set.chunkOf);
   S.progress = states;
   S.misplaced = misplaced;
-  S.statsDays = (S.store.get(KEYS.stats(setId)) || {}).days || {};
+  const statsDoc = S.store.get(KEYS.stats(setId)) || {};
+  S.statsDays = statsDoc.days || {};
+  S.recentAsks = pruneRecentAsks(statsDoc.recentAsks || {});
   const sess = S.store.get(KEYS.session(setId));
   S.session = (sess && sess.v === 1 && !sess.finishedAt && Array.isArray(sess.queue) && sess.current)
     ? structuredClone(sess) : null;
@@ -162,7 +165,39 @@ function persistWordState(wordId) {
 }
 function persistStats() {
   const setId = S.settings.activeWordSetId;
-  S.store.save(KEYS.stats(setId), { days: structuredClone(S.statsDays) });
+  S.store.save(KEYS.stats(setId), {
+    days: structuredClone(S.statsDays),
+    recentAsks: structuredClone(S.recentAsks),
+  });
+}
+
+// ---------- 直近24時間の出題履歴(仕様 4.1 先取り復習の重み) ----------
+const RECENT_WINDOW_MS = 24 * 60 * 60 * 1000;
+
+function pruneRecentAsks(obj) {
+  const cutoff = Date.now() - RECENT_WINDOW_MS;
+  const out = {};
+  for (const [id, ts] of Object.entries(obj)) {
+    if (!Array.isArray(ts)) continue;
+    const kept = ts.filter((t) => typeof t === 'number' && t > cutoff);
+    if (kept.length) out[id] = kept;
+  }
+  return out;
+}
+
+function recordRecentAsk(wordId) {
+  S.recentAsks = pruneRecentAsks(S.recentAsks);
+  (S.recentAsks[wordId] = S.recentAsks[wordId] || []).push(Date.now());
+}
+
+function recentAskCounts() {
+  const cutoff = Date.now() - RECENT_WINDOW_MS;
+  const m = new Map();
+  for (const [id, ts] of Object.entries(S.recentAsks)) {
+    const n = ts.filter((t) => t > cutoff).length;
+    if (n) m.set(id, n);
+  }
+  return m;
 }
 function persistSession() {
   const setId = S.settings.activeWordSetId;
@@ -207,7 +242,7 @@ function startSession(mode, queueOverride) {
   if (queueOverride) {
     queue = queueOverride.slice(0, S.settings.sessionSize);
   } else {
-    queue = buildQueue(mode, set.words, S.progress, today, newBudgetToday(today), S.settings.sessionSize);
+    queue = buildQueue(mode, set.words, S.progress, today, newBudgetToday(today), S.settings.sessionSize, recentAskCounts());
   }
   if (!queue.length) {
     renderStudy('empty', { mode });
@@ -307,6 +342,7 @@ function onAnswer(selected) {
   else day.unknown += 1;
   if (isNew) day.newWords += 1;
   S.statsDays[today] = day;
+  recordRecentAsk(q.wordId);
 
   persistWordState(q.wordId);
   persistStats();

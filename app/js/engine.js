@@ -2,6 +2,7 @@
 
 export const INTERVALS = [0, 1, 3, 7, 14, 30, 60, 120, 180]; // Lv.0〜8 の日数
 export const MASTERED_LEVEL = 5; // 習得済みの基準(暫定)
+export const RECENT_DECAY = 0.7; // 先取り復習: 過去24時間の出題1回ごとの重み減衰率
 
 export function localDate(d = new Date()) {
   const y = d.getFullYear();
@@ -81,11 +82,27 @@ export function shuffled(items, rng) {
   return a;
 }
 
+// 日付文字列(YYYY-MM-DD)の差(to - from)を日数で返す
+export function dayDiff(from, to) {
+  return Math.round((Date.parse(to) - Date.parse(from)) / 86400000);
+}
+
+// 重み付き非復元抽選(Efraimidis-Spirakis): 重みに比例した確率で count 件を選ぶ
+export function weightedSample(items, count, weightOf, rng) {
+  return items
+    .map((it) => ({ it, key: Math.pow(rng(), 1 / Math.max(weightOf(it), 1e-12)) }))
+    .sort((a, b) => b.key - a.key)
+    .slice(0, count)
+    .map((e) => e.it);
+}
+
 // 出題対象のキューを作る(仕様 4.1)。
 // words: ランク順の単語配列(ランク不明は末尾)
 // states: Map<wordId, state>
 // newBudget: 今日まだ学習を開始できる新出単語数
-export function buildQueue(mode, words, states, today, newBudget, size) {
+// recentCounts: Map<wordId, 過去24時間の出題回数>(省略可)
+// rng: 乱数関数(省略時は毎回変わるシードで生成)
+export function buildQueue(mode, words, states, today, newBudget, size, recentCounts, rng) {
   const learned = [];
   const unlearned = [];
   for (const w of words) {
@@ -108,21 +125,21 @@ export function buildQueue(mode, words, states, today, newBudget, size) {
   if (mode === 'normal') {
     ids = [...due.map((w) => w.id), ...unlearned.slice(0, Math.max(0, newBudget)).map((w) => w.id)];
     // 設定問題数に満たない場合は先取り復習で埋める:
-    // 復習期限が近い順(同じ期限なら習熟度の低い順、次いでランク順)。
+    // 学習済みの単語から重み付き抽選で選ぶ。重みは復習期限が近いほど大きく
+    // (1/(1+期限までの日数))、過去24時間の出題1回ごとに RECENT_DECAY 倍に減衰する。
     // 期限前の正解は習熟度を変えないため、復習間隔には影響しない。
     if (ids.length < size) {
       const inQueue = new Set(ids);
-      const ahead = learned
-        .filter((w) => !inQueue.has(w.id))
-        .sort((a, b) => {
-          const sa = states.get(a.id), sb = states.get(b.id);
-          const na = sa.nextReviewDate || '9999-12-31';
-          const nb = sb.nextReviewDate || '9999-12-31';
-          if (na !== nb) return na < nb ? -1 : 1;
-          if (sa.level !== sb.level) return sa.level - sb.level;
-          return rankOrder(a) - rankOrder(b);
-        });
-      ids = [...ids, ...ahead.slice(0, size - ids.length).map((w) => w.id)];
+      const candidates = learned.filter((w) => !inQueue.has(w.id));
+      const r = rng || makeRng('ahead:' + Date.now() + ':' + Math.random());
+      const picked = weightedSample(candidates, size - ids.length, (w) => {
+        const st = states.get(w.id);
+        const daysUntil = st.nextReviewDate == null
+          ? 365 : Math.max(0, dayDiff(today, st.nextReviewDate));
+        const asked = (recentCounts && recentCounts.get(w.id)) || 0;
+        return Math.pow(RECENT_DECAY, asked) / (1 + daysUntil);
+      }, r);
+      ids = [...ids, ...picked.map((w) => w.id)];
     }
   } else if (mode === 'new') {
     ids = unlearned.slice(0, Math.max(0, newBudget)).map((w) => w.id);
