@@ -14,8 +14,8 @@ import {
 } from './engine.js';
 import { buildExport, exportFilename, validateImport, applyImport } from './backup.js';
 
-const APP_VERSION = '0.1.0';
-const APP_UPDATED_AT = '2026-12-14 00:55 JST'; // 再公開時に更新する
+const APP_VERSION = '0.1.1';
+const APP_UPDATED_AT = '2026-12-23 13:25 JST'; // 再公開時に更新する
 const SET_REGISTRY = [
   { id: 'ngsl-spoken-1.2', setUrl: 'data/set-ngsl-spoken-1.2.json', quizUrl: 'data/quiz-ngsl-spoken-1.2.json' },
 ];
@@ -693,7 +693,19 @@ function buildPromptCard(q, w) {
     text: isEnJa ? w.word : primaryMeaning(w),
   }));
   if (q.type === 'context' && q.context) {
-    card.appendChild(contextNode(q.context, isEnJa ? w.word : null));
+    const ctx = contextNode(q.context, isEnJa ? w.word : null);
+    // 日英形式では空欄が正解の英単語そのものなので、読み上げボタンは英日形式のみ
+    if (isEnJa && speechAvailable()) {
+      const status = el('p', { class: 'tts-status', 'aria-live': 'polite' });
+      const btn = el('button', { class: 'btn small', 'aria-label': '例文を発音', text: '🔊' });
+      btn.addEventListener('click', () => playTts(q.context.split('___').join(w.word), btn, status));
+      ctx.appendChild(document.createTextNode(' '));
+      ctx.appendChild(btn);
+      card.appendChild(ctx);
+      card.appendChild(status);
+    } else {
+      card.appendChild(ctx);
+    }
   }
   if (q.hint) card.appendChild(el('span', { class: 'chip hint', text: 'ヒント: ' + q.hint }));
   return card;
