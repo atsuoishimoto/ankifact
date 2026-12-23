@@ -14,8 +14,8 @@ import {
 } from './engine.js';
 import { buildExport, exportFilename, validateImport, applyImport } from './backup.js';
 
-const APP_VERSION = '0.1.2';
-const APP_UPDATED_AT = '2026-12-23 13:43 JST'; // 再公開時に更新する
+const APP_VERSION = '0.1.3';
+const APP_UPDATED_AT = '2026-12-23 18:05 JST'; // 再公開時に更新する
 const SET_REGISTRY = [
   { id: 'ngsl-spoken-1.2', setUrl: 'data/set-ngsl-spoken-1.2.json', quizUrl: 'data/quiz-ngsl-spoken-1.2.json' },
 ];
