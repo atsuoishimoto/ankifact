@@ -4,7 +4,7 @@ you|/ju/|代:あなた,あなたたち|You look happy.|あなたはうれしそ�
 and|/ænd/|接:〜と,そして|I like tea and coffee.|私は紅茶とコーヒーが好きです。||bread ___ butter|接続詞
 it|/ɪt/|代:それ|It is my bag.|それは私のかばんです。||
 to|/tu/|前:〜へ,〜に|We walk to school.|私たちは学校へ歩いて行きます。||He goes ___ work by bus.|前置詞
-a|/ə/|冠:ある〜,一つの|I have a pen.|私はペンを1本持っています。||She is ___ nurse.|冠詞
+a|/ə/|冠:一つの,ある〜|I have a pen.|私はペンを1本持っています。||She is ___ nurse.|冠詞
 have|/hæv/|動:持っている,食べる|I have two cats.|私は猫を2匹飼っています。|past=had,pp=had,3rd=has|
 of|/əv/|前:〜の|a cup of tea|1杯の紅茶||a glass ___ water|前置詞
 do|/du/|動:する,行う|Do your homework.|宿題をしなさい。|past=did,pp=done,3rd=does|
@@ -35,6 +35,6 @@ what|/wʌt/|代:何|What is this?|これは何ですか。||
 just|/dʒʌst/|副:ちょうど,ただ〜だけ|He just arrived.|彼はちょうど着いたところです。||
 well|/wɛl/|副:上手に,よく;感:ええと|She sings well.|彼女は歌が上手です。|comp=better,sup=best|
 one|/wʌn/|数:1,一つ|I have one question.|質問が一つあります。||
-with|/wɪð/|前:〜と一緒に,〜を使って|Come with me.|私と一緒に来てください。||Cut it ___ a knife.|前置詞
+with|/wɪð/|前:〜と一緒に,〜を使って|Come with me.|私と一緒に来てください。||I live ___ my parents.|前置詞
 if|/ɪf/|接:もし〜ならば|If it rains, we stay home.|もし雨なら、私たちは家にいます。||___ you are tired, rest.|接続詞
-at|/æt/|前:〜で,〜に|We meet at the station.|私たちは駅で会います。||School starts ___ nine.|前置詞
+at|/æt/|前:〜で,〜に|We meet at the station.|私たちは駅で会います。||I work ___ a bank.|前置詞

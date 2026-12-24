@@ -23,7 +23,7 @@ woman|/ˈwʊmən/|名:女の人|That woman is a doctor.|あの女の人は医者
 guy|/ɡaɪ/|名:男,やつ|He is a nice guy.|彼はいいやつです。||
 each|/itʃ/|限:それぞれの;代:各自|Each student has a desk.|生徒それぞれに机があります。||___ team has five players.|限定詞
 hard|/hɑrd/|形:難しい,硬い;副:熱心に|This question is hard.|この問題は難しいです。||
-couple|/ˈkʌpəl/|名:2人組,夫婦|a couple of days|2、3日||
+couple|/ˈkʌpəl/|名:2人組,夫婦|A young couple lives next door.|隣に若い夫婦が住んでいます。||
 love|/lʌv/|動:愛する,大好きである|I love my family.|私は家族を愛しています。||
 speak|/spik/|動:話す|She speaks three languages.|彼女は3つの言語を話します。|past=spoke,pp=spoken|
 group|/ɡrup/|名:集団,グループ|Make groups of four.|4人の班を作りなさい。||

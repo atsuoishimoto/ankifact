@@ -35,6 +35,6 @@ care|/kɛr/|名:世話,注意;動:気にかける|Take care of yourself.|お体�
 pick|/pɪk/|動:選ぶ,摘む|Pick a card.|カードを1枚選んでください。||
 type|/taɪp/|名:型,タイプ|What type of car is that?|あれはどんなタイプの車ですか。||
 matter|/ˈmætɚ/|名:問題,事柄|What's the matter?|どうしたのですか。||
-such|/sʌtʃ/|限:そのような|Don't say such things.|そんなことを言わないでください。||I've never seen ___ a big dog.|限定詞
+such|/sʌtʃ/|限:そのような|Don't say such things.|そんなことを言わないでください。||I don't read ___ books.|限定詞
 until|/ənˈtɪl/|前:〜まで(ずっと)|Wait until noon.|正午まで待ってください。||Stay here ___ five.|前置詞
 hope|/hoʊp/|動:望む,願う|I hope you get well soon.|早く良くなりますように。||

@@ -5,7 +5,7 @@ how|/haʊ/|副:どのように,どれくらい|How do you go to school?|どう�
 back|/bæk/|副:戻って;名:背中,後ろ|Come back soon.|すぐに戻ってきてください。||
 year|/jɪr/|名:年,1年|A year has twelve months.|1年には12の月があります。||
 by|/baɪ/|前:〜によって,〜のそばに|I go to work by train.|私は電車で通勤しています。||a book written ___ him|前置詞
-any|/ˈɛni/|限:何か,少しの〜も|Do you have any questions?|何か質問はありますか。||Do you have ___ money?|限定詞
+any|/ˈɛni/|限:いくらかの,何か,少しの〜も|Do you have any questions?|何か質問はありますか。||Do you have ___ money?|限定詞
 lot|/lɑt/|名:たくさん|I have a lot of books.|私はたくさんの本を持っています。||
 way|/weɪ/|名:方法,道|This is the best way.|これが一番良い方法です。||
 put|/pʊt/|動:置く|Put the cup on the table.|カップをテーブルに置いてください。|past=put,pp=put|
@@ -21,7 +21,7 @@ kind|/kaɪnd/|名:種類;形:親切な|What kind of food do you like?|どんな�
 tell|/tɛl/|動:伝える,教える|Tell me your name.|あなたの名前を教えてください。|past=told,pp=told|
 only|/ˈoʊnli/|副:〜だけ,たった|I have only one coin.|私はコインを1枚しか持っていません。||
 should|/ʃʊd/|助:〜すべきだ,〜したほうがよい|You should sleep early.|早く寝たほうがいいですよ。||You ___ see a doctor.|助動詞
-over|/ˈoʊvɚ/|前:〜の上に,〜を越えて|A bridge goes over the river.|橋が川の上に架かっています。||Jump ___ the fence.|前置詞
+over|/ˈoʊvɚ/|前:〜の上に,〜を越えて|A bridge goes over the river.|橋が川の上に架かっています。||A lamp hangs ___ the table.|前置詞
 little|/ˈlɪtəl/|形:小さい,少しの|a little dog|小さな犬|comp=less,sup=least|
 day|/deɪ/|名:日,1日|Have a nice day.|良い一日を。||
 into|/ˈɪntu/|前:〜の中へ|He walked into the room.|彼は部屋の中へ入っていきました。||Pour milk ___ the cup.|前置詞

@@ -7,7 +7,7 @@ quick|/kwɪk/|形:速い,すばやい|a quick answer|すばやい返答||
 lady|/ˈleɪdi/|名:女性,婦人|a kind old lady|親切な年配の女性|pl=ladies|
 mile|/maɪl/|名:マイル|We walked two miles.|私たちは2マイル歩きました。||
 aware|/əˈwɛr/|形:気づいている,知っている|I am aware of the risk.|その危険は承知しています。||
-contact|/ˈkɑntækt/|名:連絡,接触;動:連絡する|Please contact me by email.|メールで連絡してください。||
+contact|/ˈkɑntækt/|名:連絡,接触;動:連絡する|I lost contact with him.|彼と連絡が取れなくなりました。||
 single|/ˈsɪŋɡəl/|形:たった一つの,独身の|a single bed|シングルベッド||
 copy|/ˈkɑpi/|名:写し,一部;動:写す|Make a copy of this page.|このページのコピーを取ってください。|past=copied,pp=copied,3rd=copies|
 effort|/ˈɛfɚt/|名:努力|Your effort will pay off.|努力は報われますよ。||

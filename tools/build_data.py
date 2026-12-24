@@ -32,7 +32,6 @@ INFL_KEYS = {"past", "pp", "ing", "3rd", "pl", "comp", "sup"}
 # 意味の文字列一致では検出できない同義・類義の組(目視検品の結果)。
 # 同じグループの単語同士は誤答候補にしない。
 EXCLUDE_GROUPS = [
-    {"speak", "say", "talk", "tell"},
     {"make", "create", "produce"},
     {"learn", "study", "teach"},
     {"finish", "end", "stop"},
@@ -42,6 +41,31 @@ EXCLUDE_GROUPS = [
     {"bring", "carry", "take"},
     {"watch", "look", "see"},
     {"true", "real"},
+    {"see", "understand"},
+    {"see", "know"},
+    {"should", "ought"},
+    {"if", "whether"},
+    {"all", "every", "each"},
+    {"may", "can"},
+    {"for", "to"},
+    {"to", "toward"},
+    {"through", "across"},
+    {"through", "during"},
+    {"but", "though", "although"},
+    {"good", "nice", "lovely", "great", "wonderful", "fine", "okay", "alright"},
+    {"very", "so", "much", "quite", "pretty", "fairly", "rather", "really", "absolutely", "totally", "completely"},
+    {"no", "not", "never"},
+    {"just", "exactly"},
+    {"course", "class"},
+    {"law", "rule"},
+    {"think", "suppose", "guess", "expect"},
+    {"be", "become"},
+    {"have", "hold", "keep", "carry"},
+    {"want", "like"},
+    {"speak", "say", "talk", "tell", "mention"},
+    {"important", "main", "major"},
+    {"different", "other"},
+    {"some", "any", "several"},
 ]
 
 

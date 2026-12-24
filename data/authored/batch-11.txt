@@ -2,7 +2,7 @@ wonder|/ˈwʌndɚ/|動:〜かしらと思う;名:驚き|I wonder why he is late.
 boy|/bɔɪ/|名:男の子,少年|The boy is playing soccer.|その男の子はサッカーをしています。||
 usually|/ˈjuʒuəli/|副:たいてい,普段は|I usually walk to school.|私はたいてい歩いて学校に行きます。||
 public|/ˈpʌblɪk/|形:公共の,公の|a public library|公共図書館||
-less|/lɛs/|副:より少なく;限:より少ない|Eat less sugar.|砂糖を控えなさい。||
+less|/lɛs/|副:より少なく;限:より少ない|You should work less.|働く量を減らしたほうがいいですよ。||
 worry|/ˈwɝi/|動:心配する|Don't worry about it.|心配しないでください。||
 funny|/ˈfʌni/|形:おかしい,面白い|a funny story|面白い話||
 yesterday|/ˈjɛstɚdeɪ/|副:昨日|It rained yesterday.|昨日は雨が降りました。||
@@ -26,7 +26,7 @@ almost|/ˈɔlmoʊst/|副:ほとんど,もう少しで|It's almost noon.|もう�
 list|/lɪst/|名:一覧,リスト|a shopping list|買い物リスト||
 difference|/ˈdɪfərəns/|名:違い,差|the difference between the two|二つの違い||
 ninety|/ˈnaɪnti/|数:90|My grandmother is ninety.|祖母は90歳です。||
-against|/əˈɡɛnst/|前:〜に反対して,〜に対して|I am against the plan.|私はその計画に反対です。||We played ___ their team.|前置詞
+against|/əˈɡɛnst/|前:〜に反対して,〜に対して|I am against the plan.|私はその計画に反対です。||Are you for or ___ the idea?|前置詞
 forget|/fɚˈɡɛt/|動:忘れる|Don't forget your umbrella.|傘を忘れないでください。|past=forgot,pp=forgotten|
 page|/peɪdʒ/|名:ページ|Open your book to page ten.|本の10ページを開いてください。||
 light|/laɪt/|名:光,明かり;形:軽い|Turn on the light.|明かりをつけてください。||

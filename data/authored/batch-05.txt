@@ -10,7 +10,7 @@ remember|/rɪˈmɛmbɚ/|動:覚えている,思い出す|I remember his face.|�
 maybe|/ˈmeɪbi/|副:たぶん,もしかすると|Maybe she is right.|たぶん彼女が正しいです。||
 old|/oʊld/|形:古い,年をとった|an old temple|古いお寺||
 test|/tɛst/|名:試験,テスト|We have a test tomorrow.|明日テストがあります。||
-home|/hoʊm/|名:家,家庭;副:家へ|Welcome home.|おかえりなさい。||
+home|/hoʊm/|名:家,家庭;副:家へ|This is my home.|ここが私の家です。||
 change|/tʃeɪndʒ/|動:変える,変わる;名:変化|I changed my plan.|私は計画を変えました。||
 though|/ðoʊ/|接:〜だけれども|Though it was cold, we walked.|寒かったけれど、私たちは歩きました。||___ he is young, he is wise.|接続詞
 house|/haʊs/|名:家,住宅|They live in a big house.|彼らは大きな家に住んでいます。||
@@ -23,7 +23,7 @@ around|/əˈraʊnd/|前:〜の周りに;副:あちこちに|We sat around the ta
 write|/raɪt/|動:書く|Write your name here.|ここに名前を書いてください。|past=wrote,pp=written|
 most|/moʊst/|限:ほとんどの;副:最も|Most students come by bike.|ほとんどの学生は自転車で来ます。||
 move|/muv/|動:動く,引っ越す|Don't move.|動かないでください。||
-every|/ˈɛvri/|限:すべての,毎〜|I run every morning.|私は毎朝走ります。||I brush my teeth ___ day.|限定詞
+every|/ˈɛvri/|限:毎〜,すべての|I run every morning.|私は毎朝走ります。||I brush my teeth ___ day.|限定詞
 today|/təˈdeɪ/|副:今日|It is sunny today.|今日は晴れです。||
 twenty|/ˈtwɛnti/|数:20|She is twenty years old.|彼女は20歳です。||
 else|/ɛls/|副:他に,その他の|Anything else?|他に何かありますか。||
