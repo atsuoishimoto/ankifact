@@ -14,8 +14,8 @@ import {
 } from './engine.js';
 import { buildExport, exportFilename, validateImport, applyImport } from './backup.js';
 
-const APP_VERSION = '0.1.4';
-const APP_UPDATED_AT = '2026-12-24 09:06 JST'; // 再公開時に更新する
+const APP_VERSION = '0.1.5';
+const APP_UPDATED_AT = '2026-12-30 15:35 JST'; // 再公開時に更新する
 const SET_REGISTRY = [
   { id: 'ngsl-spoken-1.2', setUrl: 'data/set-ngsl-spoken-1.2.json', quizUrl: 'data/quiz-ngsl-spoken-1.2.json' },
 ];
@@ -869,11 +869,7 @@ function buildResultScreen() {
   const sess = S.session;
   const c = sess.counts;
   const rate = c.answered ? Math.round((c.correct / c.answered) * 100) : 0;
-  let timeText = null;
-  if (sess.startedAt && sess.finishedAt) {
-    const sec = Math.max(0, Math.round((new Date(sess.finishedAt) - new Date(sess.startedAt)) / 1000));
-    timeText = `${Math.floor(sec / 60)}分${sec % 60}秒`;
-  }
+  const t = availableTargets(localDate());
   const wrap = el('div', { class: 'stack' });
   const card = el('div', { class: 'card result-card' },
     el('h2', { text: '学習結果' }),
@@ -886,7 +882,8 @@ function buildResultScreen() {
     el('div', { class: 'stats' },
       statTile('新出単語', c.newCount),
       statTile('復習した\n単語', c.reviewCount),
-      ...(timeText ? [statTile('学習時間', timeText)] : [])));
+      statTile('今日の\n復習対象', t.due),
+      statTile('今日の\n新出残り', t.newAvailable)));
   const btns = el('div', { class: 'btn-col' });
   if (sess.wrongIds.length) {
     const ids = sess.wrongIds.slice();
